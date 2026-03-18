@@ -1,0 +1,12 @@
+﻿[
+  {
+    "TableName": "EXX_LOCP_CONF",
+    "TableDescription": "EXX - SUNAT CONFIGURACION",
+    "TableType": "bott_NoObject"
+  },
+  {
+    "TableName": "EXX_SETUP",
+    "TableDescription": "Setup de AddOns de EXXIS",
+    "TableType": "bott_NoObject"
+  }
+]

@@ -1,0 +1,74 @@
+﻿[
+  {
+    "TableName": "@EXX_LOCP_CONF",
+    "Name": "EXX_RUC",
+    "Description": "RUC de Consulta",
+    "Type": "db_Alpha",
+    "SubType": "st_None",
+    "EditSize": 15,
+    "DefaultValue": "",
+    "Mandatory": "tNO",
+    "ValidValuesMD": []
+  },
+  {
+    "TableName": "@EXX_LOCP_CONF",
+    "Name": "EXX_CLID",
+    "Description": "Client Id",
+    "Type": "db_Alpha",
+    "SubType": "st_None",
+    "EditSize": 254,
+    "DefaultValue": "",
+    "Mandatory": "tNO",
+    "ValidValuesMD": []
+  },
+  {
+    "TableName": "@EXX_LOCP_CONF",
+    "Name": "EXX_CLSE",
+    "Description": "Client Secret",
+    "Type": "db_Alpha",
+    "SubType": "st_None",
+    "EditSize": 254,
+    "DefaultValue": "",
+    "Mandatory": "tNO",
+    "ValidValuesMD": []
+  },
+  {
+    "TableName": "@EXX_SETUP",
+    "Name": "EXX_ADDN",
+    "Description": "Nombre del AddOn",
+    "Type": "db_Alpha",
+    "SubType": "st_None",
+    "LinkedSystemObject": null,
+    "LinkedUDO": null,
+    "LinkedTable": null,
+    "EditSize": 100,
+    "DefaultValue": null,
+    "ValidValuesMD": []
+  },
+  {
+    "TableName": "@EXX_SETUP",
+    "Name": "EXX_VERS",
+    "Description": "Version del AddOn",
+    "Type": "db_Alpha",
+    "SubType": "st_None",
+    "LinkedSystemObject": null,
+    "LinkedUDO": null,
+    "LinkedTable": null,
+    "EditSize": 100,
+    "DefaultValue": null,
+    "ValidValuesMD": []
+  },
+  {
+    "TableName": "@EXX_SETUP",
+    "Name": "EXX_RUTA",
+    "Description": "Ruta auxiliar para AddOn",
+    "Type": "db_Alpha",
+    "SubType": "st_None",
+    "LinkedSystemObject": null,
+    "LinkedUDO": null,
+    "LinkedTable": null,
+    "EditSize": 254,
+    "DefaultValue": null,
+    "ValidValuesMD": []
+  }
+]
